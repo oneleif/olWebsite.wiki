@@ -1,3 +1,3 @@
 # Front end guidelines
 
-Use JEST
+Use JEST: https://jestjs.io/
