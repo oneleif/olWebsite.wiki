@@ -8,6 +8,7 @@ Welcome to the olWebsite wiki!
 5. "Developer Docs" pages 
 6. "Blogs" page, which shows the top viewed blogs with filters by user and tag.
 7. Login system for developers vs viewers.
+8. Dashboard for followed users/page (React grid layout?). Possibly include an RSS feed
 
 # Developer docs
 1. Interface documentation for APIs
