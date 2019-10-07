@@ -15,6 +15,7 @@ Welcome to the olWebsite wiki!
 # Sub Domains
 1. Home page- with link to github, personal site, bio, etc.
 2. Blog page- different facing blogs page based on auth. 
+* Ability to like, share, and report blogs
 3. Need a way to create a custom subdomain for using your own front/backend. This would generate a basic React front end, hooked into the Vapor backend
 4. Need some UI to manage the subdomain Navigation, front/backend source code, and hosting
 
