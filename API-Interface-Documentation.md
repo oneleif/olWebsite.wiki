@@ -1,6 +1,16 @@
-Routes:
+# Routes
 /Blogs/blog-id
 
-Authentication:
+# Authentication
 * google
 * github
+
+# Data Types
+## User
+* First name
+* Last name
+* email address
+
+
+## 
+
