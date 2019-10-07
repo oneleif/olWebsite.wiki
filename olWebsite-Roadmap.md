@@ -3,7 +3,7 @@ Welcome to the olWebsite wiki!
 # Main domain
 1. "Home" Page for Info on oneleif and how to find us on social media, as well as a Discord invite
 2. "Featured" Page for the best tutorials, blogs, videos, etc.
-3. "Meet The Team" page
+3. "Meet The Team" page. With filters by tags (i.e. filter by languages they use, whether they are mentors), find their discord name.
 4. "Search" Page, with the ability to filter through all subdomain blogs
 5. "Developer Docs" pages 
 6. "Blogs" page, which shows the top viewed blogs with filters by user and tag.
