@@ -7,6 +7,7 @@ Welcome to the olWebsite wiki!
 4. "Search" Page, with the ability to filter through all subdomain blogs
 5. "Developer Docs" pages 
 6. "Blogs" page, which shows the top viewed blogs with filters by user and tag.
+7. Login system for developers vs viewers.
 
 # Developer docs
 1. Interface documentation for APIs
