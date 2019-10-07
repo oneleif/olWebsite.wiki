@@ -9,6 +9,7 @@ Welcome to the olWebsite wiki!
 6. "Blogs" page, which shows the top viewed blogs with filters by user and tag.
 7. Login system for developers vs viewers.
 8. Dashboard for followed users/page (React grid layout?). Possibly include an RSS feed
+9. Map of where the developers/users are from.
 
 # Developer docs
 1. Interface documentation for APIs
