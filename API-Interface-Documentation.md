@@ -1,0 +1,2 @@
+Routes:
+/Blogs/blog-id
