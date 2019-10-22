@@ -1,1 +1,38 @@
 Welcome to the olWebsite wiki!
+
+# MVP: 
+
+## Home Page:
+* Feautured content Carousel
+* About oneleif text
+* Join us box with social media links
+* footer with nav
+
+## Meet The Team Page:
+* Title picture (maybe a map of everyone's location)
+* Search bar (for searching by name and tags)
+* Cards for each member (driven off of developer profiles)
+
+## Dev docs:
+* Title image
+* Search bar (for searching by name and tags)
+* Cards for each doc
+
+## Active Projects:
+* Title image (maybe a video explaining about the projects)
+* Search bar (for searching by name and tags)
+* Cards for each project
+
+## Resources:
+* Title image (maybe another featured carousel)
+* Search bar (for searching by name and tags)
+* Cards for each resource
+
+## Blogs:
+* Title image (maybe another featured carousel)
+* Search bar (for searching by name and tags)
+* Cards for each blog
+
+## Login/sign up
+* Buttons for google and github
+* Custom form with UserData per the API docs
