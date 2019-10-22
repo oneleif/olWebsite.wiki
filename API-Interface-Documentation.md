@@ -16,6 +16,7 @@
 * profile picture: Image
 * bio: String
 * links: [String] (linkedin, github, etc)
+* location/address: String (used for the team map)
 
 ## Post
 * title: String
