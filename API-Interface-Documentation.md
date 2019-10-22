@@ -15,6 +15,7 @@
 * tags for languages, platforms, etc. : [String] (have some presets, or let them use custom ones)
 * profile picture: Image
 * bio: String
+* links: [String] (linkedin, github, etc)
 
 ## Post
 * title: String
