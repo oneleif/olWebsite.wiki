@@ -10,12 +10,15 @@
 * First name: String
 * Last name: String
 * email address: String
-* name in discord: String
-* tags for languages, platforms, etc. : [String]
+* discord username: String
+* github username
+* tags for languages, platforms, etc. : [String] (have some presets, or let them use custom ones)
 
-## Blog
-* Blog name: String
+## Post
+* title: String
+* description: String
 * Last modified date: Timestamp
 * Created date: Timestamp
 * Author: User
 * Tags: [String]
+* URL: String
