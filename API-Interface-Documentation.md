@@ -13,6 +13,8 @@
 * discord username: String
 * github username: String
 * tags for languages, platforms, etc. : [String] (have some presets, or let them use custom ones)
+* profile picture: Image
+* bio: String
 
 ## Post
 * title: String
