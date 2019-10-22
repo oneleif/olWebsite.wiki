@@ -11,7 +11,7 @@
 * Last name: String
 * email address: String
 * discord username: String
-* github username
+* github username: String
 * tags for languages, platforms, etc. : [String] (have some presets, or let them use custom ones)
 
 ## Post
