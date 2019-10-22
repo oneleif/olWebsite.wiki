@@ -5,7 +5,7 @@ Welcome to the olWebsite wiki!
 ## Home Page:
 * Feautured content Carousel
 * About oneleif text
-* Join us box with social media links
+* Join us box with social media links (youtube, twitter, github, and discord)
 * footer with nav
 
 ## Meet The Team Page:
