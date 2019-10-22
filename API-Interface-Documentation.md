@@ -22,3 +22,4 @@
 * Author: User
 * Tags: [String]
 * URL: String
+* Content: MarkdownString
