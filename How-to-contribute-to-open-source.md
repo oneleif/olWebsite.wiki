@@ -18,6 +18,9 @@ So, oneleif as a community owns the oneleif website, for example. You as a devel
 
 For information regarding forking a repository, see this article from GitHub: https://help.github.com/en/github/getting-started-with-github/fork-a-repo
 
+# What do I work on?
+You have a copy of our project, and now you need to actually work on something. Well, its as simple as looking at the [Projects](https://github.com/oneleif/olWebsite/projects) tab of the repository and picking a ticket that is in the To Do tab!
+
 # Submitting code
 So, you now have a copy of our repository and you've made a code change, now what?
 
