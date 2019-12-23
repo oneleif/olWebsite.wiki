@@ -3,6 +3,11 @@ Welcome to the olWebsite wiki!
 # MVP: 
 MVP stands for Minimum Viable Product, or the most minimal features that need completed to be considered a functioning application
 
+# User Interface (UI) Mockups
+Please see the following link for the mockups of the features described below: https://www.figma.com/file/mTy2TSSWVpAiuoirWb0ofo/oneleif-web?node-id=0%3A1
+
+Note: the UI is still a work in progress, so before putting in too much work, check with the community managers to make sure you understand the task at hand
+
 ## Home Page:
 * Feautured content Carousel
 * About oneleif text
