@@ -1,5 +1,5 @@
 # Welcome 
-welcome to the oneleif website (olWebsite) wiki!
+Welcome to the oneleif website (olWebsite) wiki!
 
 The pages here are intended for those that would like to contribute to the oneleif website by submitting bug reports, suggesting new features, building extensions, or even submitting pull requests.
 
