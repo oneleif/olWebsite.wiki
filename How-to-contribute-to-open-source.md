@@ -24,3 +24,10 @@ So, you now have a copy of our repository and you've made a code change, now wha
 You will need to submit a Pull Request (a Request for oneleif to Pull your code into our version of the repository).
 
 For information regarding Pull Requests (commonly calls PRs) see the following article from GitHub: https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests
+
+# I found a bug, what now?!
+Awesome, now we need you to take note of this bug!
+
+Head on over to the issues for the project, for example see the following link for the issues of the oneleif website backend/API: https://github.com/oneleif/olWebsite/issues
+
+Do a quick look through of the issues and make sure you aren't making a duplicate. If you don't see any similar issues, add yours with steps to reproduce the bug. 
