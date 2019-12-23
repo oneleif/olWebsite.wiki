@@ -1,6 +1,7 @@
 Welcome to the olWebsite wiki!
 
 # MVP: 
+MVP stands for Minimum Viable Product, or the most minimal features that need completed to be considered a functioning application
 
 ## Home Page:
 * Feautured content Carousel
