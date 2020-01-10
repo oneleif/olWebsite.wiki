@@ -27,3 +27,4 @@
 * Tags: [String]
 * URL: String
 * Content: MarkdownString
+* PostType : Enum (Post, DevDog, ActiveProject, UserProfile)
