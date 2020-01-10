@@ -7,7 +7,7 @@ Welcome to the olWebsite wiki!
 4. "Search" Page, with the ability to filter through all subdomain blogs
 5. "Developer Docs" pages: code standards, APIs, links to wiki's, tutorials for installing dev environments (i.e. react) 
 6. "Blogs" page, which shows the top viewed blogs with filters by user and tag.
-7. Login system for developers vs viewers.
+7. Login system for developers vs viewers. It would be nice to have some UI to allow developers to create pages/blogs at runtime and have them added to the database rather than creating them in JSON, they can create them in markdown.
 8. Dashboard for followed users/page (React grid layout?). Possibly include an RSS feed
 9. Map of where the developers/users are from.
 10. "Resources" page with filters by: language, platform, experience level, etc.
