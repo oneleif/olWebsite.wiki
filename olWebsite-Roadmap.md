@@ -22,7 +22,7 @@ Welcome to the olWebsite wiki!
 4. Need some UI to manage the subdomain Navigation, front/backend source code, and hosting
 
 # Misc
-1. NPM private registry for docs
+1. NPM private registry for custom components: carousel, cards, etc
 2. Ability to host custom data (videos, large files, games, etc)
 3. Blogs made with markdown?
 
