@@ -5,7 +5,7 @@ Welcome to the olWebsite wiki!
 2. "Featured" Page for the best tutorials, blogs, videos, etc.
 3. "Meet The Team" page. With filters by tags (i.e. filter by languages they use, whether they are mentors), find their discord name.
 4. "Search" Page, with the ability to filter through all subdomain blogs
-5. "Developer Docs" pages 
+5. "Developer Docs" pages: code standards, APIs, links to wiki's, tutorials for installing dev environments (i.e. react) 
 6. "Blogs" page, which shows the top viewed blogs with filters by user and tag.
 7. Login system for developers vs viewers.
 8. Dashboard for followed users/page (React grid layout?). Possibly include an RSS feed
