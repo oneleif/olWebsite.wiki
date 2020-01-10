@@ -9,6 +9,7 @@ Welcome to the olWebsite wiki!
 6. "Posts" page, which shows the top viewed blogs, tutorials, videos with filters by user and tag.
 7. Login system for developers vs viewers. It would be nice to have some UI to allow developers to create pages/blogs at runtime and have them added to the database rather than creating them in JSON, they can create them in markdown.
 8. Dashboard for followed users/page (React grid layout?). Possibly include an RSS feed. Include updates from github profiles (check out GitHub API).
+9. Proposal page for proposing an active project with an approval process and a for with: explanation, link to repo, etc.
 
 # Developer docs
 1. Interface documentation for APIs
