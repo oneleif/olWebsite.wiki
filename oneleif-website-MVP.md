@@ -48,5 +48,27 @@ Note: the UI is still a work in progress, so before putting in too much work, ch
 * Cards for each post (with an image, title, sub-description)
 
 ## Login/sign up
-* Buttons for google and github
-* Custom form with UserData per the API docs
+* First page of Signing Up is simply input for email/password AND Buttons for google/github login
+* Once Signed Up, direct user to the profile for entering personal information
+
+## Profile
+The profile should contain 4 pages of information
+A profile should be capable of being followed by another user to get updates about their work
+
+### Social Information
+* Form with UserData per the API docs
+* If you are the user looking at the profile, you should see an "edit profile" button
+* Ability to set profile picture
+
+### Posts
+This page contains all of the posts made and edited by this user, it should look just like the normal Posts page
+
+### Projects
+This page contains all of the Active Projects the user is a part of, it should look just like the normal Active Projects page.
+
+We can get the Active Project information by querying the active project GitHub repositories, and checking if the GitHubUserName field of the user is contained in a project's collaborators.
+
+### Dashboard/User metrics
+This page should contain generated graphs and infographics (maybe optionally decided upon by the user).
+
+This page should show a feed of recently updated posts, followed users, similar to the GitHub Dashboard.
