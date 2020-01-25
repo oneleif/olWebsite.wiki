@@ -24,18 +24,16 @@
 * links: [String] (linkedin, github, etc)
 * location/address: String (used for the team map), optional
 
-### /register (POST):
+### /register (POST): Register
 * username: String
 * password: String
 
-### /login (POST):
+### /login (POST): Login
 * username: String
 * password: String
 
-### /api/social (POST):
+### /api/social (POST): Update Profile
 * social
-
-### Update Profile
 
 ## Post
 * title: String
