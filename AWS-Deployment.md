@@ -36,6 +36,7 @@ Create a new key pair and name it "username-desktop"
 # Instance setup
 ## Update the server, install auto-upgrades and time service, reboot:
 `
+
 sudo su
 apt-get update && apt-get upgrade -y && apt-get dist-upgrade -y && apt-get install htop -y
 
@@ -44,6 +45,7 @@ apt-get install unattended-upgrades -y && dpkg-reconfigure -plow unattended-upgr
 apt-get install ntp -y && ntpq -p && service ntp restart
 
 reboot
+
 `
 ## follow medium until deploy.sh
 * clone olWebsite to ~/
