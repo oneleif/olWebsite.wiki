@@ -41,6 +41,9 @@ apt-get update && apt-get upgrade -y && apt-get dist-upgrade -y && apt-get insta
 apt-get install unattended-upgrades -y && dpkg-reconfigure -plow unattended-upgrades
 apt-get install ntp -y && ntpq -p && service ntp restart
 reboot
+
+sudo apt-get install clang libicu-dev libcurl4-openssl-dev lldb git wget unzip -y
+wget https://swift.org/builds/swift-4.1-release/ubuntu1604/swift-4.1-RELEASE/swift-4.1-RELEASE-ubuntu16.04.tar.gz
 ```
 
 ## follow medium until deploy.sh
