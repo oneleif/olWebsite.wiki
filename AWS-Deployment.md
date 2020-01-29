@@ -32,3 +32,12 @@ Steps
 Create a new key pair and name it "username-desktop"
 
 9. Add billing alerts
+
+# Instance setup
+## Update the server, install auto-upgrades and time service, reboot:
+`sudo su
+apt-get update && apt-get upgrade -y && apt-get dist-upgrade -y && apt-get install htop -y
+apt-get install unattended-upgrades -y && dpkg-reconfigure -plow unattended-upgrades
+apt-get install ntp -y && ntpq -p && service ntp restart
+reboot
+`
