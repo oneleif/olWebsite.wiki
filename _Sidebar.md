@@ -3,6 +3,8 @@
 ## Project Management
 * [Website Roadmap](https://github.com/oneleif/olWebsite/wiki/olWebsite-Roadmap)
 * [Website MVP](https://github.com/oneleif/olWebsite/wiki/oneleif-website-MVP)
+* [Google ads](https://github.com/oneleif/olWebsite/wiki/Google-ads)
+
 
 ## Contributing
 * [How to Contribute](https://github.com/oneleif/olWebsite/wiki/How-to-contribute-to-open-source)
