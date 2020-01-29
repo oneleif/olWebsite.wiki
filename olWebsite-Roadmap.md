@@ -10,6 +10,8 @@ Welcome to the olWebsite wiki!
 7. Login system for developers vs viewers. It would be nice to have some UI to allow developers to create pages/blogs at runtime and have them added to the database rather than creating them in JSON, they can create them in markdown.
 8. Dashboard for followed users/page (React grid layout?). Possibly include an RSS feed. Include updates from github profiles (check out GitHub API).
 9. Proposal page for proposing an active project with an approval process and a for with: explanation, link to repo, etc.
+10. Ideas page for holding ideas of apps/games/websites that haven't been done before and don't currently have time for.
+11. Project/Team management tool for tracking progress on Active Projects and measuring learning of hatchlings. Allows leaders to help keep learners accountable and notify those subscribed with updates or reminders.
 
 # Developer docs
 1. Interface documentation for APIs
