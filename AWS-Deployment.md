@@ -38,8 +38,11 @@ Create a new key pair and name it "username-desktop"
 `
 sudo su
 apt-get update && apt-get upgrade -y && apt-get dist-upgrade -y && apt-get install htop -y
+
 apt-get install unattended-upgrades -y && dpkg-reconfigure -plow unattended-upgrades
+
 apt-get install ntp -y && ntpq -p && service ntp restart
+
 reboot
 `
 ## follow medium until deploy.sh
