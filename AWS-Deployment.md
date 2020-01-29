@@ -1,0 +1,1 @@
+This is a guide to deploy our vapor instance to AWS for making the CI/CD pipeline streamlined.
