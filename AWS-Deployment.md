@@ -42,6 +42,10 @@ apt-get install ntp -y && ntpq -p && service ntp restart
 reboot
 `
 
+## follow medium until deploy.sh
+* clone olWebsite to ~/
+* run our custom deploy
+
 References: 
 * prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
 * setup putty: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html\
