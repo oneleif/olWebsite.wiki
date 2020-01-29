@@ -23,10 +23,10 @@ Steps
 * Default settings (no tags)
 
 6. Configure Security Groups
-* Add a rule: 
-Type: Custom TCP
-Port Range: 8080
-Source: your PC's IP
-Description: web port
+* Add a rule: override the default ssh with "myIP/32"
 
 7. Review
+* Just launch the instance
+
+8. Tags
+Create a new key pair and name it "username-desktop"
