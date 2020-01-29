@@ -58,3 +58,4 @@ References:
 * prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
 * setup putty: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html\
 * vapor guide: https://medium.com/swiftybeaver-blog/deployment-of-a-vapor-app-to-aws-ec2-f577eaa6c38c
+* vapor install: https://docs.vapor.codes/3.0/install/ubuntu/
