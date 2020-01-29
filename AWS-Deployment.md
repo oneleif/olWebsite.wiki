@@ -30,3 +30,5 @@ Steps
 
 8. Tags
 Create a new key pair and name it "username-desktop"
+
+9. Add billing alerts
