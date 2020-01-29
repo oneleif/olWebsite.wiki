@@ -43,3 +43,4 @@ reboot
 `
 
 * prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
+* setup putty: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html
