@@ -44,6 +44,8 @@ reboot
 
 sudo apt-get install clang libicu-dev libcurl4-openssl-dev lldb git wget unzip -y
 wget https://swift.org/builds/swift-4.1-release/ubuntu1604/swift-4.1-RELEASE/swift-4.1-RELEASE-ubuntu16.04.tar.gz
+tar zxf swift-4* && rm -rf swift-4*
+
 ```
 
 ## follow medium until deploy.sh
