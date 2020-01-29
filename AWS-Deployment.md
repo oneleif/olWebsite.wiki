@@ -7,7 +7,7 @@ Steps
 
 # Create EC2 instance: 
 1. Choose AMI:
-* Ubuntu Server 18.04 LTS (HVM), SSD Volume Type 
+* Ubuntu Server 16.04 LTS (HVM), SSD Volume Type 
 * Choose the 64-bit (x86) option
 
 2. Instance Type:
