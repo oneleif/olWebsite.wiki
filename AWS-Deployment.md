@@ -42,5 +42,7 @@ apt-get install ntp -y && ntpq -p && service ntp restart
 reboot
 `
 
+References: 
 * prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
-* setup putty: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html
+* setup putty: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html\
+* vapor guide: https://medium.com/swiftybeaver-blog/deployment-of-a-vapor-app-to-aws-ec2-f577eaa6c38c
