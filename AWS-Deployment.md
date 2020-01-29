@@ -41,3 +41,5 @@ apt-get install unattended-upgrades -y && dpkg-reconfigure -plow unattended-upgr
 apt-get install ntp -y && ntpq -p && service ntp restart
 reboot
 `
+
+* prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
