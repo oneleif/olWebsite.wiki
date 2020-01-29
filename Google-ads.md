@@ -1,0 +1,1 @@
+This page is a tutorial to working with google adsense
