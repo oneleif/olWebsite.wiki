@@ -52,6 +52,8 @@ source ~/.bashrc
 * clone olWebsite to ~/
 * run our custom deploy
 
+## new users need a key
+
 References: 
 * prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
 * setup putty: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html\
