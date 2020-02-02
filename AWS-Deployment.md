@@ -54,10 +54,37 @@ source ~/.bashrc
 
 ## new users need a key
 
-## build docker container
+# Deploying new version
+
+## Building docker container
+1. Build new version image
+```bash
 sudo docker build -t oneleif-api:latest -f web.Dockerfile --build-arg env=production  . 
-sudo docker create -p 80:80 --name oneleif-api oneleif-api   
-sudo docker start oneleif-api  
+```
+
+2. Stop previous working version
+```bash
+sudo docker ps
+
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                NAMES
+c3788b91c762        oneleif-api         "/bin/sh -c './Run s…"   5 minutes ago       Up 5 minutes        0.0.0.0:80->80/tcp   oneleif-api
+```
+
+```bash
+sudo docker stop oneleif-api
+```
+
+3. Remove old container
+```bash
+sudo docker rm oneleif-api`
+```
+
+4. Create a new container
+```bash
+sudo docker create -p 80:80 --name oneleif-api oneleif-api
+```
+
+That's all :)
 
 References: 
 * prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
