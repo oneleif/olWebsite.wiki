@@ -56,8 +56,8 @@ source ~/.bashrc
 
 ## build docker container
 sudo docker build -t oneleif-api:latest -f web.Dockerfile --build-arg env=production  . 
-
-
+sudo docker create -p 80:80 --name oneleif-api oneleif-api   
+sudo docker start oneleif-api  
 
 References: 
 * prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
