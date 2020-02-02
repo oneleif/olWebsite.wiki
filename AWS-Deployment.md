@@ -65,3 +65,4 @@ References:
 * vapor guide: https://medium.com/swiftybeaver-blog/deployment-of-a-vapor-app-to-aws-ec2-f577eaa6c38c
 * vapor install: https://docs.vapor.codes/3.0/install/ubuntu/
 * vapor + react: https://www.vaporforums.io/viewThread/25
+* vapor nginx: https://docs.vapor.codes/4.0/deploy/nginx/
