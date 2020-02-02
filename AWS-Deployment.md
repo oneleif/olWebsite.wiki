@@ -91,7 +91,7 @@ In order to see the logs of the running container execute this command:
 ```bash
 sudo docker logs oneleif-api
 ```
-_Note: if you want to see the logs in real-time, add the `-f` option_
+_Note: if you want to see the logs in real-time, add the `-f` option, then Ctrl+C to exit_
 
 References: 
 * prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
