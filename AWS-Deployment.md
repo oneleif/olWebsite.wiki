@@ -76,7 +76,7 @@ sudo docker stop oneleif-api
 
 3. Remove old container
 ```bash
-sudo docker rm oneleif-api`
+sudo docker rm oneleif-api
 ```
 
 4. Create a new container
