@@ -79,9 +79,10 @@ sudo docker stop oneleif-api
 sudo docker rm oneleif-api
 ```
 
-4. Create a new container
+4. Create a new container and start it
 ```bash
 sudo docker create -p 80:80 --name oneleif-api oneleif-api
+sudo docker start oneleif-api
 ```
 
 That's all :)
