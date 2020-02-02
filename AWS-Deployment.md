@@ -54,6 +54,11 @@ source ~/.bashrc
 
 ## new users need a key
 
+## build docker container
+sudo docker build -t oneleif-api:latest -f web.Dockerfile --build-arg env=production  . 
+
+
+
 References: 
 * prereqs: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
 * setup putty: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html\
