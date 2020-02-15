@@ -31,11 +31,6 @@ Note: the UI is still a work in progress, so before putting in too much work, ch
 * Search bar (for searching by name and tags)
 * Cards for each member (driven off of developer profiles, including their: profile image, bio, and a link to their profile)
 
-## Dev docs:
-* Title image
-* Search bar (for searching by document name and tags)
-* Cards for each doc
-
 ## Active Projects:
 * Title image (maybe a video explaining about the projects)
 * Text explaining what an active project is
