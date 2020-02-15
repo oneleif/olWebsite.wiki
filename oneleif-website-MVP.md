@@ -26,11 +26,6 @@ Note: the UI is still a work in progress, so before putting in too much work, ch
 * Join us box with social media links (youtube, twitter, github, and discord)
 * footer with nav
 
-## Meet The Team Page:
-* Title picture (maybe a map of everyone's location)
-* Search bar (for searching by name and tags)
-* Cards for each member (driven off of developer profiles, including their: profile image, bio, and a link to their profile)
-
 ## Active Projects:
 * Title image (maybe a video explaining about the projects)
 * Text explaining what an active project is
@@ -43,14 +38,22 @@ Note: the UI is still a work in progress, so before putting in too much work, ch
 * Links to relevant info (github, website, etc)
 * Written in markdown?
 
+## Meet The Team Page:
+* Title picture (maybe a map of everyone's location)
+* Search bar (for searching by name and tags)
+* Cards for each member (driven off of developer profiles, including their: profile image, bio, and a link to their profile)
+* Core team shown statically at first.
+
+## Login/sign up
+* First page of Signing Up is simply input for email/password AND Buttons for google/github login
+* Once Signed Up, direct user to the profile for entering personal information
+
 ## Posts:
 * Title image (maybe another featured carousel)
 * Search bar (for searching by name and tags)
 * Cards for each post (with an image, title, sub-description)
 
-## Login/sign up
-* First page of Signing Up is simply input for email/password AND Buttons for google/github login
-* Once Signed Up, direct user to the profile for entering personal information
+
 
 ## Profile
 The profile should contain 4 pages of information
