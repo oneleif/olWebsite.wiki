@@ -14,7 +14,7 @@ Please see the following link for the mockups of the features described below: h
 
 Note: the UI is still a work in progress, so before putting in too much work, check with the community managers to make sure you understand the task at hand
 
-## Landing Page:
+## Landing/Home Page:
 * Feautured content Carousel
 * About oneleif text
 * Join us box with social media links (youtube, twitter, github, and discord)
