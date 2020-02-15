@@ -20,11 +20,9 @@ Note: the UI is still a work in progress, so before putting in too much work, ch
 * Join us box with social media links (youtube, twitter, github, and discord)
 * footer with nav
 
-## Home/About Us Page:
-* Feautured content Carousel
-* About oneleif text
-* Join us box with social media links (youtube, twitter, github, and discord)
-* footer with nav
+## Contact Us Page:
+* How we interact with potential partners
+* Email
 
 ## Active Projects:
 * Title image (maybe a video explaining about the projects)
