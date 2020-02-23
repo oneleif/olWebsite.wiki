@@ -21,7 +21,7 @@ Note: the UI is still a work in progress, so before putting in too much work, ch
 * footer with nav
 
 ## Contact Us Page:
-* How we interact with potential partners
+* Social media links (youtube, twitter, linkedin, discord, github, medium)
 * Email
 
 ## Active Projects:
