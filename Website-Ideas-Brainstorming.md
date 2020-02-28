@@ -6,3 +6,4 @@ This page is a list of ideas for things we could add to the oneleif website, tha
   - basic markdown to jsx
   - ability to pass custom markdown rules to processor
   - ability to pass custom css styling and add classnames to markdown
+  - display/preview/edit mode
