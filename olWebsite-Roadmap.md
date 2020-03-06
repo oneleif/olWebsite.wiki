@@ -12,6 +12,7 @@ Welcome to the olWebsite wiki!
 9. Proposal page for proposing an active project with an approval process and a for with: explanation, link to repo, etc.
 10. Ideas page for holding ideas of apps/games/websites that haven't been done before and don't currently have time for.
 11. Project/Team management tool for tracking progress on Active Projects and measuring learning of hatchlings. Allows leaders to help keep learners accountable and notify those subscribed with updates or reminders.
+12. Page for oneleif Swag! place for members to buy oneleif merchandise
 
 # Developer docs
 1. Interface documentation for APIs
