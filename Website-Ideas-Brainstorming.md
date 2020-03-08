@@ -7,3 +7,9 @@ This page is a list of ideas for things we could add to the oneleif website, tha
   - ability to pass custom markdown rules to processor
   - ability to pass custom css styling and add classnames to markdown
   - display/preview/edit mode
+
+### Projects
+- Propose Project Submit page
+- Project edit page
+  - allow user to update description, image
+- Propose Project Review Page
