@@ -70,6 +70,39 @@ ssl_certificate /etc/letsencrypt/live/api.oneleif.com/fullchain.pem;
 ssl_certificate_key /etc/letsencrypt/live/api.oneleif.com/privkey.pem;
 ```
 
+## Add redirect from HTTP to HTTPS
+Here is a full example of Nginx virtual host with redirection from HTTP to HTTPS
+
+```
+server {
+    server_name dev.api.oneleif.com;
+    listen 80;
+    listen [::]:80;
+
+    rewrite ^ https://$server_name$uri last;
+}
+
+server {
+    server_name dev.api.oneleif.com;
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+
+    ssl_certificate /etc/letsencrypt/live/dev.api.oneleif.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/dev.api.oneleif.com/privkey.pem;
+
+    location / {
+        proxy_pass http://127.0.0.1:8081;
+        proxy_pass_header Server;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_pass_header Server;
+        proxy_connect_timeout 3s;
+        proxy_read_timeout 10s;
+    }
+}
+```
+
 ## Renewing SSL certificates
 In the end, configure the following job on your server crontab to auto-renew SSL certificate if required.
 
