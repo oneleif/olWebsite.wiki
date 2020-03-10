@@ -54,6 +54,14 @@ source ~/.bashrc
 
 ## new users need a key
 
+## Issue with port 80 on Ubuntu AWS
+We had an issue that port 80 was not accessible from remote because of misconfiguration of `iptables`, even when you allow to access your server from every host on every port in EC2 Security Group setup.
+
+To fix that, you need to call this command
+```sh
+sudo iptables -A IN_public_allow -p tcp -m tcp --dport 80 -m conntrack --ctstate NEW -j ACCEPT
+```
+
 # Deploying new version
 
 ## Building docker container
