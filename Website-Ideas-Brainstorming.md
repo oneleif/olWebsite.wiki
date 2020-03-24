@@ -9,6 +9,8 @@ This page is a list of ideas for things we could add to the oneleif website, tha
   - display/preview/edit mode
 - page to allow members to propose and vote on stream topics
   - the page is public, but only members can propose and vote
+- page to show github contribution leaderboards
+  - this would allow people to see who contribute most to open source
 
 ### Projects
 - Propose Project Submit page
