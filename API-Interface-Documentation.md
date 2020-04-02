@@ -12,7 +12,7 @@
 * social: SocialInformation
 
 ## Social Information
-* User name: String
+* User name: String (required, or anonymous users with posts that aren't public)
 * First name: String
 * Last name: String
 * email address: String
