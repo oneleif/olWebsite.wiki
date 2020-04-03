@@ -1,4 +1,4 @@
-#### [Version 1.0.0 - MVP](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Front-End-Version-1.0.0---MVP)
+#### [Version 1.0.0 - MVP](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Version-1.0.0---MVP)
 03/02/20 - Present 
 
 
