@@ -1,4 +1,4 @@
-# This Page is to consolidate notes taken at meetings. Used for reference and to keep track of our thoughts
+This Page is to consolidate notes taken at meetings. Used for reference and to keep track of our thoughts
 
 | Meeting Subject | Date     | Link |
 | --------------- | -------- | ---- |
