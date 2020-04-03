@@ -1,5 +1,10 @@
 **03/02/20 - Present**
 
+To get involved with version 1.0.0 looks for issues with the [**v1**](https://github.com/oneleif/olWebsite-React/projects/1?card_filter_query=label%3Av1) tag.
+
+
+***
+
 # Features
 
 ### Website Navigation
