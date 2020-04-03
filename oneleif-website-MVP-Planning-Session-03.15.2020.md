@@ -10,7 +10,7 @@ MVP stands for Minimum Viable Product, or the most minimal features that need co
 * Recruiters
 
 # User Interface (UI) Mockups
-Please see the following link for the mockups of the features described below: https://www.figma.com/file/mTy2TSSWVpAiuoirWb0ofo/oneleif-web?node-id=0%3A1
+Please see the following link for the mockups of the features described below: https://www.figma.com/file/zukLdUXgDYBhPAU8NZbljW/OL-Website-Workspace?node-id=1449%3A0
 
 Note: the UI is still a work in progress, so before putting in too much work, check with the community managers to make sure you understand the task at hand
 
