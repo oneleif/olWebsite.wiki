@@ -2,7 +2,6 @@
 
 ## Project Management
 * [Website Roadmap](https://github.com/oneleif/olWebsite/wiki/olWebsite-Roadmap)
-* [Website MVP](https://github.com/oneleif/olWebsite/wiki/oneleif-website-MVP)
 * [Website Ideas/Brainstorming](https://github.com/oneleif/olWebsite/wiki/Website-Ideas-Brainstorming)
 * [Google ads](https://github.com/oneleif/olWebsite/wiki/Google-ads)
 * [AWS Deployment](https://github.com/oneleif/olWebsite/wiki/AWS-Deployment)
