@@ -8,7 +8,7 @@
 * [AWS Deployment](https://github.com/oneleif/olWebsite/wiki/AWS-Deployment)
 * [AWS Domain Setup](https://github.com/oneleif/olWebsite/wiki/AWS-Domain-IP-setup)
 * [SSL Certificates](https://github.com/oneleif/olWebsite/wiki/SSL-Certificates)
-
+* [oneleif Meeting Notes](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Meeting-Notes)
 
 
 ## Contributing
