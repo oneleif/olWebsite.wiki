@@ -23,3 +23,4 @@ If you missed one of our meetings you can always go back and watch on [youtube](
 | MVP Planning    | 03/15/20 | [MVP Plan](https://github.com/oneleif/olWebsite/wiki/oneleif-website-MVP-Planning-Session-03.15.2020) | [link](https://www.youtube.com/watch?v=hwQOrMmzMLA) |
 | Website Meeting | 03/22/20 |       | [link](https://www.youtube.com/watch?v=tLGleZtysTo) |
 | User Auth UI.   | 04/02/20 | [User Auth UI](https://hackmd.io/0bU8rmFISemhPIuta9gsbA?both) | [link](https://www.youtube.com/watch?v=IToaqQkQhBA) |
+| Design Meeting  | 04/05/20 |[Notes](https://www.notion.so/oneleif/500d894d3c144501b516eaeef84c75c1?v=d8fc55bc3ebe4357bb949bd746bacb48&p=b30fdf1f0dd44572a609e490c975f6ff) | |
