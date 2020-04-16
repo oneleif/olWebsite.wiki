@@ -11,6 +11,7 @@ This page is a list of ideas for things we could add to the oneleif website, tha
   - the page is public, but only members can propose and vote
 - page to show github contribution leaderboards
   - this would allow people to see who contribute most to open source
+- page to assign homework and have comments on it
 
 ### Projects
 - Propose Project Submit page
