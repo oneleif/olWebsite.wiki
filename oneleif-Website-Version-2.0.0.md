@@ -7,31 +7,37 @@ To get involved with version 2.0.0 looks for issues with the [**v2**](https://gi
 
 ***
 
-# Features
+# Road Map
 
-### Website Navigation
-* Toolbar
-  * Add Search Bar
-  * Add Login/Register Buttons
-* UI: Can be seen at the top of every mockup
+### Version 1.1.0
+* Analytics
+* Cookie Policy
+  * Cookie Modal
+  * Privacy Policy
+  * Term & Conditions
+* About Us Page
+* Detailed Project View
 
-### Active Projects Page:
-* Dynamic oneleif projects (aka project information stored on back end)
-* Projects are searchable by tags and Project Title
+### Version 1.1.5
+* Authentication
+  * Login
+  * Register
+  * Log out
+  * Forgot Password
+* User Profile
+  * Profile Set Up
+* Meet the Community
+* More Functionality on 404
 
-### Meet The Team Page:
-* Dynamic oneleif members (aka project information stored on back end)
-* Cards are clickable
-  * Links to User Profiles
-* 3D map that shows members locations anonymously
+### Version 1.2.0
+* Projects
+  * Project Proposal
+  * Project Approval Admin View
 
-### User Authentication
-* Login Functionality
-  * Email/Github/Google
-* Register Functionality
-* Log out Functionality
+### Version 1.3.0
+* Posts
+  * Create Posts
+  * Display Posts
 
-### User Profile View
-* User View (Self)
-* External View
-* Mobile Views
+### Version 1.4.0
+* Search
