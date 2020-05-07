@@ -25,4 +25,5 @@ If you missed one of our meetings you can always go back and watch on [youtube](
 | User Auth UI.   | 04/02/20 | [User Auth UI](https://hackmd.io/0bU8rmFISemhPIuta9gsbA?both) | [link](https://www.youtube.com/watch?v=IToaqQkQhBA) |
 | Design Meeting  | 04/05/20 |[Notes](https://hackmd.io/OclM0Xc_RGC3f36NEKNqrw) | [link](https://www.youtube.com/watch?v=_SKUnBeXS9o) |
 | Website Meeting | 04/19/20 |        | [link](https://www.youtube.com/watch?v=0gjWWvy6yNQ) |
-| Version 2 Meeting | 04/24/20 | [Notes](https://hackmd.io/@oneleif/r1Ks0ClFI) | | 
+| Version 2 Meeting | 04/24/20 | [Notes](https://hackmd.io/@oneleif/r1Ks0ClFI) | |
+| Design Meeting  | 05/03/20 | [link](https://hackmd.io/mFBnRG8uSRC_wU7gX8IC3Q?view) | |
