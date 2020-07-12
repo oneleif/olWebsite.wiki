@@ -27,3 +27,4 @@ If you missed one of our meetings you can always go back and watch on [youtube](
 | Website Meeting | 04/19/20 |        | [link](https://www.youtube.com/watch?v=0gjWWvy6yNQ) |
 | Version 2 Meeting | 04/24/20 | [Notes](https://hackmd.io/@oneleif/r1Ks0ClFI) | [link](https://www.youtube.com/watch?v=ugcAHM8DHmk) |
 | Design Meeting  | 05/03/20 | [Notes](https://hackmd.io/mFBnRG8uSRC_wU7gX8IC3Q?view) | |
+| Design Meeting  | 05/12/20 | [Notes](https://hackmd.io/eLRYeStMTs2hgr3yCb5HKQ?both) | | 
