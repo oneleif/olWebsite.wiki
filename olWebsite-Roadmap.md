@@ -1,10 +1,12 @@
 #### [Version 1.0.0 - MVP](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Version-1.0.0---MVP)
-03/02/20 - Present 
+03/02/20 - 09/09/2020
 
-**Branch:** [develop-v1](https://github.com/oneleif/olWebsite-React/tree/develop-v1)
+~**Branch:** [develop-v1](https://github.com/oneleif/olWebsite-React/tree/develop-v1)~
 
 #### [Version 2.0.0 - MVP](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Version-2.0.0)
-TBA
+09/09/2020 - Present
+
+**Branch:** [develop](https://github.com/oneleif/olWebsite-React/tree/develop)
 ***
 
 Welcome to the olWebsite wiki!
