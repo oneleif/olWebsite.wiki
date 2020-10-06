@@ -3,7 +3,7 @@
 
 ~**Branch:** [develop-v1](https://github.com/oneleif/olWebsite-React/tree/develop-v1)~
 
-#### [Version 2.0.0 - MVP](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Version-2.0.0)
+#### [Version 2.0.0](https://github.com/oneleif/olWebsite/wiki/oneleif-Website-Version-2.0.0)
 09/09/2020 - Present
 
 **Branch:** [develop](https://github.com/oneleif/olWebsite-React/tree/develop)
